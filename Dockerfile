@@ -1,4 +1,4 @@
-FROM quay.io/sclorg/s2i-core-c9s:20261110@sha256:c908c17724f499a31ce54ff396bb497ecd96e4dddb4e5b2d7053cbbdde6821b8 AS base
+FROM quay.io/sclorg/s2i-core-c9s:20261215@sha256:a20f76f42c761457f91e71693332fe4744460f7c2484103eca21114f6df3cf0e AS base
 FROM ghcr.io/radiorabe/ubi9-minimal:0.12.1@sha256:9a3f83629f9dd656727266b28ceb962824a337c34dab911ff4f0fce75acea642
 
 ENV \
